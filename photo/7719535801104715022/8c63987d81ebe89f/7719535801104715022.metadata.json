@@ -1,0 +1,224 @@
+{
+  "id": "7719535801104715022",
+  "desc": "",
+  "createTime": "1797344540",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7719535801104715022",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=z1RGj63XmGFZlyzlp1mhiVcGmKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "originCover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=z1RGj63XmGFZlyzlp1mhiVcGmKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7662248374184641549",
+    "shortId": "",
+    "uniqueId": "zeke_nga",
+    "nickname": "✦ 𝖅𝖊𝖐𝖊.𝖏𝖕𝖌 ✦",
+    "avatarLarger": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/b2959b6e913fab424fb421ce78abab0f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aac9c535&x-expires=1797577200&x-signature=yXQNsWcl8imajrPm4YDIBUkR0jY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/b2959b6e913fab424fb421ce78abab0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce668037&x-expires=1797577200&x-signature=R%2FX8hU5Np0aUNOZgCkc06hSLL6o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/b2959b6e913fab424fb421ce78abab0f~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e9f9a2ae&x-expires=1797577200&x-signature=KuJrrw7vNMLU19mZb69oZsDu50o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "@Trippie Redd ain't you my gangster bitc",
+    "createTime": 1784006253,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAzfakjUIMyfqpvwTxrUKgLEupKPiByhOKbeMKKzyXfwpcsZ0sHCvS8WZs0E5PnGcN",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7704812967322109958",
+    "title": "Most important",
+    "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oQbfbAJsruGfZKVzFlWQA2Mj1sKmElUxge8KAf",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oU9tZCEMPQAQqEIqH7FfBBganfRA72IqZADmtU~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oU9tZCEMPQAQqEIqH7FfBBganfRA72IqZADmtU~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oU9tZCEMPQAQqEIqH7FfBBganfRA72IqZADmtU~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+    "authorName": "Wendy Elizabeth",
+    "original": false,
+    "private": false,
+    "duration": 150,
+    "album": "Most important",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 150.998,
+      "preciseShootDuration": 150.998,
+      "preciseAuditionDuration": 150.998,
+      "preciseVideoDuration": 6000
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": [
+        {
+          "ShowStrategy": "1",
+          "Platform": 3,
+          "SongId": "3PD1zJFZyyokqBmPdS9Nos",
+          "MetaSongId": "7704810633133279238"
+        }
+      ]
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 150
+  },
+  "challenges": [],
+  "stats": {
+    "diggCount": 25300,
+    "shareCount": 1952,
+    "commentCount": 274,
+    "playCount": 149000,
+    "collectCount": "3327"
+  },
+  "statsV2": {
+    "diggCount": "25300",
+    "shareCount": "1952",
+    "commentCount": "274",
+    "playCount": "149000",
+    "collectCount": "3327",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 125,
+    "followingCount": 41,
+    "heart": 27200,
+    "heartCount": 27200,
+    "videoCount": 42,
+    "diggCount": 10500,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=ZdRe6tuHDysj2CMgcrT793hnznE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=z1RGj63XmGFZlyzlp1mhiVcGmKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 1664,
+        "imageHeight": 1436
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/662b6d90b28f4db29ff648156fc62cb2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=Amw29Znn5Ov9Al7P%2F54Lz%2BbVnpQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/662b6d90b28f4db29ff648156fc62cb2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=vgBZdXiZCWlX%2BAmXplDr1Ha06a8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+          ]
+        },
+        "imageWidth": 2032,
+        "imageHeight": 1436
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=z1RGj63XmGFZlyzlp1mhiVcGmKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=ZdRe6tuHDysj2CMgcrT793hnznE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1664,
+      "imageHeight": 1436
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=z1RGj63XmGFZlyzlp1mhiVcGmKc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/6db9cb3284224e3787bc0b7d0e5ead26~tplv-photomode-image.jpeg?dr=9616&x-expires=1797577200&x-signature=ZdRe6tuHDysj2CMgcrT793hnznE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        ]
+      },
+      "imageWidth": 1664,
+      "imageHeight": 1436
+    },
+    "title": "this shi go hard"
+  },
+  "locationCreated": "US",
+  "suggestedWords": [
+    "i would always choose her over 10 girls",
+    "girl like me",
+    "stunna girl i choose you over 100 girls",
+    "would he pick you in a room",
+    "when a boy likes a girl",
+    "guy who look like a girl",
+    "texts with my crush"
+  ],
+  "contents": [],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "un",
+  "textTranslatable": false,
+  "titleLanguage": "en",
+  "titleTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "125",
+    "followingCount": "41",
+    "heart": "27200",
+    "heartCount": "27200",
+    "videoCount": "42",
+    "diggCount": "10500",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "zeke_nga",
+  "date": "2026-12-15T14:22:20",
+  "post_type": "image"
+}
