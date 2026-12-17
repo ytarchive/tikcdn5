@@ -1,0 +1,499 @@
+{
+  "id": "7719306954169978125",
+  "desc": "Simply having a wonderful Christmas time #thebeatles #weather #snow #simplyhavingawonderfulchristmastime #snowonfriday ",
+  "createTime": "1797291231",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7719306954169978125",
+    "height": 1280,
+    "width": 720,
+    "duration": 13,
+    "ratio": "720p",
+    "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocYDCzrjCfRMEbqEFHAZ2IQDAgLSIO6BY9fSNk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797667200&x-signature=owKDcJO6RyNVQMalUd74v7tq7WU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "originCover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okfJYLVIIg5gAGQ0PAemwf3AjkGCWGkFHDvOCD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797667200&x-signature=kSpBDucwNwnovGWY2J%2Buj6qTTiQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "dynamicCover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIHxDfMjDDhrFsCEbAEfHEQOIBSQqY6gkCRgzA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797667200&x-signature=4G%2FmWmmVf4pBljvhGOyWtht4R7w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+    "playAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oQWbzkgYQEMCV1CDHfrEADOBII1jS6NfgAqFpR/?a=1988&bti=ODszNWYuMDE6&&bt=670&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=Nzg4NDw6ZzhmZjo2ZTQ7OUBpMzk4bmw5cnA6ZjMzZzczNEAxLl40Li1iXjQxMC4tNDQ1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1f0f0a8885e613d90b277c16af5e6217&tk=tt_chain_token&btag=e040b0000",
+    "downloadAddr": "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-ve-0068c003-tx/oQfr06RZEJDICAiE6fFzbQDODYCjIgBkHMgSqA/?a=1988&bti=ODszNWYuMDE6&&bt=622&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=NTZlNDY6Z2kzOjQ5ODNpNEBpMzk4bmw5cnA6ZjMzZzczNEBfMmFhYjUyNjQxMWNfLjZfYSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=4eeadad030169ecce3cb946e7f8f3851&tk=tt_chain_token&btag=e040b0000",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": "",
+    "bitrate": 686708,
+    "encodedType": "normal",
+    "format": "mp4",
+    "videoQuality": "normal",
+    "encodeUserTag": "",
+    "codecType": "h264",
+    "definition": "720p",
+    "subtitleInfos": [],
+    "zoomCover": {
+      "240": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocYDCzrjCfRMEbqEFHAZ2IQDAgLSIO6BY9fSNk~tplv-photomode-zoomcover:240:240.jpeg?dr=9616&x-expires=1797667200&x-signature=yva%2Bk7JtmhS6Tpdh2VwQOQCga6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "480": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocYDCzrjCfRMEbqEFHAZ2IQDAgLSIO6BY9fSNk~tplv-photomode-zoomcover:480:480.jpeg?dr=9616&x-expires=1797667200&x-signature=Dd0AR6nJRWVwjOcUm41Uh97tfAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "720": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocYDCzrjCfRMEbqEFHAZ2IQDAgLSIO6BY9fSNk~tplv-photomode-zoomcover:720:720.jpeg?dr=9616&x-expires=1797667200&x-signature=1DvAcsCtZcSp5oR6oVMmNmM24lE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1",
+      "960": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocYDCzrjCfRMEbqEFHAZ2IQDAgLSIO6BY9fSNk~tplv-photomode-zoomcover:960:960.jpeg?dr=9616&x-expires=1797667200&x-signature=3fsgP2toDkjRrh4915NTnLmbjpw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8&ftpl=1"
+    },
+    "volumeInfo": {
+      "Loudness": -31.5,
+      "Peak": 0.15849
+    },
+    "bitrateInfo": [
+      {
+        "Bitrate": 686708,
+        "QualityType": 10,
+        "BitrateFPS": 25,
+        "GearName": "normal_720_0",
+        "PlayAddr": {
+          "DataSize": "1160537",
+          "Width": 720,
+          "Height": 1280,
+          "Uri": "v12044gd0000dcg7pmvog65iakc5q660",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oQWbzkgYQEMCV1CDHfrEADOBII1jS6NfgAqFpR/?a=1988&bti=ODszNWYuMDE6&&bt=670&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=Nzg4NDw6ZzhmZjo2ZTQ7OUBpMzk4bmw5cnA6ZjMzZzczNEAxLl40Li1iXjQxMC4tNDQ1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1f0f0a8885e613d90b277c16af5e6217&tk=tt_chain_token&btag=e040b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oQWbzkgYQEMCV1CDHfrEADOBII1jS6NfgAqFpR/?a=1988&bti=ODszNWYuMDE6&&bt=670&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=Nzg4NDw6ZzhmZjo2ZTQ7OUBpMzk4bmw5cnA6ZjMzZzczNEAxLl40Li1iXjQxMC4tNDQ1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1f0f0a8885e613d90b277c16af5e6217&tk=tt_chain_token&btag=e040b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=8678710b13374c7ca5ed071971a51544&is_play_url=1&item_id=7719306954169978125&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRob21hcy50d2VlbnNsb3AvdmlkZW8vNzcxOTMwNjk1NDE2OTk3ODEyNSYyMDI2MTIxNzA4MDE0NUE0MTczREM1NUUxQTVDMDAyMTk2JjE3OTc0OTQ1MDYmOGNjMDBkZTJmODhl&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjAyYTkyYjEyYzk2ZTE2ZGUxYjg3MTg2MTEwMTE5ZDBl&tk=tt_chain_token&video_id=v12044gd0000dcg7pmvog65iakc5q660"
+          ],
+          "UrlKey": "v12044gd0000dcg7pmvog65iakc5q660_h264_720p_686708",
+          "FileHash": "14a66d4c057cc2b14e2e3cb2fc416b04",
+          "FileCs": "c:0-10322-82ac"
+        },
+        "CodecType": "h264",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 88.908, \"v960\": 92.16, \"v864\": 93.199, \"v720\": 95.98}, \"ori\": {\"v1080\": 88.908, \"v960\": 92.16, \"v864\": 93.199, \"v720\": 95.98}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 177947}, {\\\"time\\\": 2, \\\"offset\\\": 271672}, {\\\"time\\\": 3, \\\"offset\\\": 372550}, {\\\"time\\\": 4, \\\"offset\\\": 463397}, {\\\"time\\\": 5, \\\"offset\\\": 543457}, {\\\"time\\\": 10, \\\"offset\\\": 973382}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 88.908, \\\"v960\\\": 92.16, \\\"v864\\\": 93.199, \\\"v720\\\": 95.98}, \\\"ori\\\": {\\\"v1080\\\": 88.908, \\\"v960\\\": 92.16, \\\"v864\\\": 93.199, \\\"v720\\\": 95.98}}}\",\"ufq\":\"{\\\"enh\\\":91.542,\\\"playback\\\":{\\\"ori\\\":84.45,\\\"srv1\\\":84.01},\\\"src\\\":91.542,\\\"trans\\\":84.45,\\\"version\\\":\\\"v1.1\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"65b88c41c0963253ad31b6f68981a242\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":64887,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\"}"
+      },
+      {
+        "Bitrate": 491692,
+        "QualityType": 2,
+        "BitrateFPS": 25,
+        "GearName": "adapt_lowest_1080_1",
+        "PlayAddr": {
+          "DataSize": "830960",
+          "Width": 1080,
+          "Height": 1920,
+          "Uri": "v12044gd0000dcg7pmvog65iakc5q660",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-ve-0068c002-tx/oQmQGeJ3II9kQYCYVyWALCGBggjPAe0wBHTtFe/?a=1988&bti=ODszNWYuMDE6&&bt=480&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=OGZpOTg7Ojk7ZWk2aWRnPEBpMzk4bmw5cnA6ZjMzZzczNEBjLy1gNjM0XmAxNDQ1YmI1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1e2d01c052f3d93c1729e2c44bd0bb4a&tk=tt_chain_token&btag=e040b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-ve-0068c002-tx/oQmQGeJ3II9kQYCYVyWALCGBggjPAe0wBHTtFe/?a=1988&bti=ODszNWYuMDE6&&bt=480&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=OGZpOTg7Ojk7ZWk2aWRnPEBpMzk4bmw5cnA6ZjMzZzczNEBjLy1gNjM0XmAxNDQ1YmI1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1e2d01c052f3d93c1729e2c44bd0bb4a&tk=tt_chain_token&btag=e040b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=89edea8f737f4bc8a6776895c60f2cf5&is_play_url=1&item_id=7719306954169978125&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRob21hcy50d2VlbnNsb3AvdmlkZW8vNzcxOTMwNjk1NDE2OTk3ODEyNSYyMDI2MTIxNzA4MDE0NUE0MTczREM1NUUxQTVDMDAyMTk2JjE3OTc0OTQ1MDYmOGNjMDBkZTJmODhl&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc2MWJkMGMyNmJjMmE4MGEwNGE4NGRiNGE2YzM2NjQw&tk=tt_chain_token&video_id=v12044gd0000dcg7pmvog65iakc5q660"
+          ],
+          "UrlKey": "v12044gd0000dcg7pmvog65iakc5q660_bytevc1_1080p_491692",
+          "FileHash": "ea0270420c626ed4e6e4a9202f75deb4",
+          "FileCs": "c:0-10540-638e"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 99.944, \"v960\": 99.907, \"v864\": 99.997, \"v720\": 100.0}, \"ori\": {\"v1080\": 94.527, \"v960\": 95.315, \"v864\": 95.226, \"v720\": 95.701}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 140680}, {\\\"time\\\": 2, \\\"offset\\\": 221326}, {\\\"time\\\": 3, \\\"offset\\\": 283993}, {\\\"time\\\": 4, \\\"offset\\\": 347941}, {\\\"time\\\": 5, \\\"offset\\\": 407774}, {\\\"time\\\": 10, \\\"offset\\\": 706274}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 99.944, \\\"v960\\\": 99.907, \\\"v864\\\": 99.997, \\\"v720\\\": 100.0}, \\\"ori\\\": {\\\"v1080\\\": 94.527, \\\"v960\\\": 95.315, \\\"v864\\\": 95.226, \\\"v720\\\": 95.701}}}\",\"ufq\":\"{\\\"enh\\\":91.542,\\\"playback\\\":{\\\"ori\\\":90.069,\\\"srv1\\\":95.486},\\\"src\\\":91.542,\\\"trans\\\":90.069,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"e91245375450b02a8794eaf362ea32ee\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":64887,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwCWAACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwCWAACgAhyAHgWWIJElySUQTPCEREREREYR8xPOX+/+v82fy/+v8yh+S/3/1/mz+X/1/jOEAg5qAgICCAAAAwAIAAADAMhA\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      },
+      {
+        "Bitrate": 321477,
+        "QualityType": 14,
+        "BitrateFPS": 25,
+        "GearName": "adapt_lower_720_1",
+        "PlayAddr": {
+          "DataSize": "543297",
+          "Width": 720,
+          "Height": 1280,
+          "Uri": "v12044gd0000dcg7pmvog65iakc5q660",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oUIEKBthAykEGIL1MDpii5dkIARf3SSgdwBhCV/?a=1988&bti=ODszNWYuMDE6&&bt=313&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=aTQ1PGczPDtmOjg0NzlnPEBpMzk4bmw5cnA6ZjMzZzczNEA0LmE1Ly4yXy8xNGE0X2IuYSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=bf89833428bf2b51dd7ac8b30f2cb71d&tk=tt_chain_token&btag=e040b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oUIEKBthAykEGIL1MDpii5dkIARf3SSgdwBhCV/?a=1988&bti=ODszNWYuMDE6&&bt=313&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=aTQ1PGczPDtmOjg0NzlnPEBpMzk4bmw5cnA6ZjMzZzczNEA0LmE1Ly4yXy8xNGE0X2IuYSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=bf89833428bf2b51dd7ac8b30f2cb71d&tk=tt_chain_token&btag=e040b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=19edb674d175472cb859102d89d2117f&is_play_url=1&item_id=7719306954169978125&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRob21hcy50d2VlbnNsb3AvdmlkZW8vNzcxOTMwNjk1NDE2OTk3ODEyNSYyMDI2MTIxNzA4MDE0NUE0MTczREM1NUUxQTVDMDAyMTk2JjE3OTc0OTQ1MDYmOGNjMDBkZTJmODhl&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjA0NGI3MDdiNzdmMmU3Yjc2ZjFmMzk5Zjg3NmM1ZjA0&tk=tt_chain_token&video_id=v12044gd0000dcg7pmvog65iakc5q660"
+          ],
+          "UrlKey": "v12044gd0000dcg7pmvog65iakc5q660_bytevc1_720p_321477",
+          "FileHash": "36e3630281d444ec93ebce43108f376f",
+          "FileCs": "c:0-10539-d35c"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 97.529, \"v960\": 98.753, \"v864\": 99.368, \"v720\": 99.537}, \"ori\": {\"v1080\": 86.998, \"v960\": 89.497, \"v864\": 90.958, \"v720\": 94.134}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 90843}, {\\\"time\\\": 2, \\\"offset\\\": 141688}, {\\\"time\\\": 3, \\\"offset\\\": 180923}, {\\\"time\\\": 4, \\\"offset\\\": 223963}, {\\\"time\\\": 5, \\\"offset\\\": 260526}, {\\\"time\\\": 10, \\\"offset\\\": 457113}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 97.529, \\\"v960\\\": 98.753, \\\"v864\\\": 99.368, \\\"v720\\\": 99.537}, \\\"ori\\\": {\\\"v1080\\\": 86.998, \\\"v960\\\": 89.497, \\\"v864\\\": 90.958, \\\"v720\\\": 94.134}}}\",\"ufq\":\"{\\\"enh\\\":91.542,\\\"playback\\\":{\\\"ori\\\":82.54,\\\"srv1\\\":93.071},\\\"src\\\":91.542,\\\"trans\\\":82.54,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"e91245375450b02a8794eaf362ea32ee\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 96.576, \\\"sr20\\\": 103.132}}\",\"audio_bit_rate\":64887,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBaIAUBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADAyE=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      },
+      {
+        "Bitrate": 244230,
+        "QualityType": 28,
+        "BitrateFPS": 25,
+        "GearName": "adapt_540_1",
+        "PlayAddr": {
+          "DataSize": "412749",
+          "Width": 576,
+          "Height": 1024,
+          "Uri": "v12044gd0000dcg7pmvog65iakc5q660",
+          "UrlList": [
+            "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-ve-0068c004-tx/o8uRBhfBpIyiId1CVkOM0kGDgAiAMi5EiGTtEw/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=OjNmaWdlODQ1NDg7NWY6OEBpMzk4bmw5cnA6ZjMzZzczNEBfMGAvNS00XzQxMjNfMjVeYSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=bdd6dd9b8c97638db8ea9573148e3220&tk=tt_chain_token&btag=e040b0000",
+            "https://v19-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-ve-0068c004-tx/o8uRBhfBpIyiId1CVkOM0kGDgAiAMi5EiGTtEw/?a=1988&bti=ODszNWYuMDE6&&bt=238&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=OjNmaWdlODQ1NDg7NWY6OEBpMzk4bmw5cnA6ZjMzZzczNEBfMGAvNS00XzQxMjNfMjVeYSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=bdd6dd9b8c97638db8ea9573148e3220&tk=tt_chain_token&btag=e040b0000",
+            "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=a5875cb268554172b1750b8d2fcc30b7&is_play_url=1&item_id=7719306954169978125&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRob21hcy50d2VlbnNsb3AvdmlkZW8vNzcxOTMwNjk1NDE2OTk3ODEyNSYyMDI2MTIxNzA4MDE0NUE0MTczREM1NUUxQTVDMDAyMTk2JjE3OTc0OTQ1MDYmOGNjMDBkZTJmODhl&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjkwZGJlZGNkNWIwODU0ODhjN2RhN2ZiOWM2ZDJmNzgz&tk=tt_chain_token&video_id=v12044gd0000dcg7pmvog65iakc5q660"
+          ],
+          "UrlKey": "v12044gd0000dcg7pmvog65iakc5q660_bytevc1_540p_244230",
+          "FileHash": "742dede8947bfcda166424e036cd8228",
+          "FileCs": "c:0-10539-1683"
+        },
+        "CodecType": "h265_hvc1",
+        "MVMAF": "{\"v2.0\": {\"srv1\": {\"v1080\": 92.195, \"v960\": 95.176, \"v864\": 95.546, \"v720\": 97.751}, \"ori\": {\"v1080\": 79.915, \"v960\": 83.74, \"v864\": 85.183, \"v720\": 89.448}}}",
+        "Format": "mp4",
+        "VideoExtra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 69785}, {\\\"time\\\": 2, \\\"offset\\\": 107650}, {\\\"time\\\": 3, \\\"offset\\\": 135562}, {\\\"time\\\": 4, \\\"offset\\\": 165353}, {\\\"time\\\": 5, \\\"offset\\\": 192371}, {\\\"time\\\": 10, \\\"offset\\\": 345322}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 92.195, \\\"v960\\\": 95.176, \\\"v864\\\": 95.546, \\\"v720\\\": 97.751}, \\\"ori\\\": {\\\"v1080\\\": 79.915, \\\"v960\\\": 83.74, \\\"v864\\\": 85.183, \\\"v720\\\": 89.448}}}\",\"ufq\":\"{\\\"enh\\\":91.542,\\\"playback\\\":{\\\"ori\\\":76.728,\\\"srv1\\\":89.008},\\\"src\\\":91.542,\\\"trans\\\":76.728,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"4b5574e16dede7b5389a11ced23de6fa\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 89.229, \\\"sr20\\\": 98.132}}\",\"audio_bit_rate\":48665,\"audio_target_bitrate\":0,\"audio_profile\":\"aac_he_v2\",\"audio_usertag\":\"\",\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBIIAQBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADAyE=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\",\"vq_enhance\":\"128\"}"
+      }
+    ],
+    "size": "1160537",
+    "VQScore": "73.69",
+    "claInfo": {
+      "hasOriginalAudio": true,
+      "enableAutoCaption": true,
+      "captionInfos": [],
+      "noCaptionReason": 3
+    },
+    "videoID": "v12044gd0000dcg7pmvog65iakc5q660",
+    "PlayAddrStruct": {
+      "DataSize": "1160537",
+      "Width": 720,
+      "Height": 1280,
+      "Uri": "v12044gd0000dcg7pmvog65iakc5q660",
+      "UrlList": [
+        "https://v16-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oQWbzkgYQEMCV1CDHfrEADOBII1jS6NfgAqFpR/?a=1988&bti=ODszNWYuMDE6&&bt=670&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=Nzg4NDw6ZzhmZjo2ZTQ7OUBpMzk4bmw5cnA6ZjMzZzczNEAxLl40Li1iXjQxMC4tNDQ1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1f0f0a8885e613d90b277c16af5e6217&tk=tt_chain_token&btag=e040b0000",
+        "https://v19-webapp-prime.us.tiktok.com/video/tos/useast5/tos-useast5-pve-0068-tx/oQWbzkgYQEMCV1CDHfrEADOBII1jS6NfgAqFpR/?a=1988&bti=ODszNWYuMDE6&&bt=670&ft=aEeq8qT0mIoPD12a.QrS3wUY2BAbMeF~O5&mime_type=video_mp4&rc=Nzg4NDw6ZzhmZjo2ZTQ7OUBpMzk4bmw5cnA6ZjMzZzczNEAxLl40Li1iXjQxMC4tNDQ1YSMzbmBeMmRzbWRhLS1kMS9zcw%3D%3D&expire=1797667319&l=20261217080145A4173DC55E1A5C002196&ply_type=2&policy=2&signature=1f0f0a8885e613d90b277c16af5e6217&tk=tt_chain_token&btag=e040b0000",
+        "https://www.tiktok.com/aweme/v1/play/?faid=1988&file_id=8678710b13374c7ca5ed071971a51544&is_play_url=1&item_id=7719306954169978125&line=0&ply_type=2&pt=dGlrdG9rLndlYmFyY2guZ2F0ZXdheSYvQHRob21hcy50d2VlbnNsb3AvdmlkZW8vNzcxOTMwNjk1NDE2OTk3ODEyNSYyMDI2MTIxNzA4MDE0NUE0MTczREM1NUUxQTVDMDAyMTk2JjE3OTc0OTQ1MDYmOGNjMDBkZTJmODhl&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjAyYTkyYjEyYzk2ZTE2ZGUxYjg3MTg2MTEwMTE5ZDBl&tk=tt_chain_token&video_id=v12044gd0000dcg7pmvog65iakc5q660"
+      ],
+      "UrlKey": "v12044gd0000dcg7pmvog65iakc5q660_h264_720p_686708",
+      "FileHash": "14a66d4c057cc2b14e2e3cb2fc416b04",
+      "FileCs": "c:0-10322-82ac"
+    }
+  },
+  "author": {
+    "id": "7706714316296700941",
+    "shortId": "",
+    "uniqueId": "thomas.tweenslop",
+    "nickname": "Thomas Tweenslop Films [1K]",
+    "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=83e1d706&x-expires=1797667200&x-signature=jVaqEb7guwcmmFYfAjpLv0k3%2BGU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=eccf6541&x-expires=1797667200&x-signature=gmUM3VaCTWTvlMCNyknWDIfbD44%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "avatarThumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=05457431&x-expires=1797667200&x-signature=e%2BOaFu2tcnqUc9Hm1vDQig%2Bb%2FVM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "signature": "",
+    "createTime": 1794359265,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAOO-7kwLN-lunzmzmxpkRRd2f98ZupLRQmt-Wid_8z2FbAXe6o92tzydDMAsXFOMM",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7719307031680666382",
+    "title": "original sound",
+    "playUrl": "https://v16m.tiktokcdn-us.com/71a8b63326c3837b7de333b30b82eca3/6b23eb56/video/tos/useast5/tos-useast5-v-27dcd7-tx/oUOkIeLGApkD6J6AHAGEInQRTUWAfCBoAPIUen/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThZ1MCVXq8Zmo&mime_type=audio_mpeg&rc=ajVubG45cnI6ZjMzZzU8NEBpajVubG45cnI6ZjMzZzU8NEBjZmZeMmRjbWRhLS1kMS9zYSNjZmZeMmRjbWRhLS1kMS9zcw%3D%3D&vvpl=1&l=20261217080145A4173DC55E1A5C002196&btag=e04070000",
+    "coverLarge": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=83e1d706&x-expires=1797667200&x-signature=jVaqEb7guwcmmFYfAjpLv0k3%2BGU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=eccf6541&x-expires=1797667200&x-signature=gmUM3VaCTWTvlMCNyknWDIfbD44%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "coverThumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/480c733136143bbdcaffde94527e31de~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=05457431&x-expires=1797667200&x-signature=e%2BOaFu2tcnqUc9Hm1vDQig%2Bb%2FVM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+    "authorName": "Thomas Tweenslop Films [1K]",
+    "original": true,
+    "private": false,
+    "duration": 13,
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 13.5575,
+      "preciseShootDuration": 13.5575,
+      "preciseAuditionDuration": 13.5575,
+      "preciseVideoDuration": 13.5575
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": true,
+    "shoot_duration": 13
+  },
+  "challenges": [
+    {
+      "id": "1235",
+      "title": "thebeatles",
+      "desc": "The Beatles are officially on TikTok! Whether you're still celebrating British bands, touring Abbey Road, or just looking Across the Universe, join the community and show your appreciation for one of the greatest bands in history.",
+      "profileLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8c3fad1d7b42be141a5ff18bb08251a6~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=4eGIh%2FyafzC6ikKWEOkgJXkph00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "profileMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8c3fad1d7b42be141a5ff18bb08251a6~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=4eGIh%2FyafzC6ikKWEOkgJXkph00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "profileThumb": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/8c3fad1d7b42be141a5ff18bb08251a6~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=4eGIh%2FyafzC6ikKWEOkgJXkph00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "coverLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/e53cc4b68df96694fe98b9474012f839~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=NvI5fUn76wJPwsJ9FgeXE%2FafzJQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "coverMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/e53cc4b68df96694fe98b9474012f839~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=NvI5fUn76wJPwsJ9FgeXE%2FafzJQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "coverThumb": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/e53cc4b68df96694fe98b9474012f839~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=NvI5fUn76wJPwsJ9FgeXE%2FafzJQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8"
+    },
+    {
+      "id": "11033",
+      "title": "weather",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "6041",
+      "title": "snow",
+      "desc": "When life gives you #Snow...",
+      "profileLarger": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/973b24968098a93ffddf361be31ead4a~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=nB5P%2But7CrXyvT0VWezA1rOtO%2F0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "profileMedium": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/973b24968098a93ffddf361be31ead4a~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=nB5P%2But7CrXyvT0VWezA1rOtO%2F0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "profileThumb": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/973b24968098a93ffddf361be31ead4a~tplv-tiktokx-origin.image?dr=9627&x-expires=1797516000&x-signature=nB5P%2But7CrXyvT0VWezA1rOtO%2F0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "42114329",
+      "title": "simplyhavingawonderfulchristmastime",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    },
+    {
+      "id": "5311228",
+      "title": "snowonfriday",
+      "desc": "",
+      "profileLarger": "",
+      "profileMedium": "",
+      "profileThumb": "",
+      "coverLarger": "",
+      "coverMedium": "",
+      "coverThumb": ""
+    }
+  ],
+  "stats": {
+    "diggCount": 292,
+    "shareCount": 51,
+    "commentCount": 14,
+    "playCount": 6737,
+    "collectCount": "84"
+  },
+  "statsV2": {
+    "diggCount": "292",
+    "shareCount": "51",
+    "commentCount": "14",
+    "playCount": "6737",
+    "collectCount": "84",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [
+    {
+      "awemeId": "",
+      "start": 41,
+      "end": 52,
+      "hashtagId": "1235",
+      "hashtagName": "thebeatles",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 53,
+      "end": 61,
+      "hashtagId": "11033",
+      "hashtagName": "weather",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 62,
+      "end": 67,
+      "hashtagId": "6041",
+      "hashtagName": "snow",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 68,
+      "end": 104,
+      "hashtagId": "42114329",
+      "hashtagName": "simplyhavingawonderfulchristmastime",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    },
+    {
+      "awemeId": "",
+      "start": 105,
+      "end": 118,
+      "hashtagId": "5311228",
+      "hashtagName": "snowonfriday",
+      "type": 1,
+      "subType": 0,
+      "isCommerce": false
+    }
+  ],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "penaltyContext": {
+    "status": 102,
+    "video_status": 10,
+    "tns_status": "102",
+    "reviewed": "0",
+    "ec_global_verdict": 1,
+    "arb_content_safety_status": 102,
+    "conclu_lifecycle_status": 1100,
+    "conclu_lifecycle_reason": 1101,
+    "conclu_calculated_time": "1797494506024",
+    "display_penalty_type": "0",
+    "display_ui_type": "0",
+    "display_policy": 0,
+    "conclu_refine_reason": "1101",
+    "aweme_type": 0,
+    "is_visitor_owner": false
+  },
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 1069,
+    "followingCount": 1190,
+    "heart": 44700,
+    "heartCount": 44700,
+    "videoCount": 46,
+    "diggCount": 375,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "duetEnabled": true,
+  "stitchEnabled": true,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "diversificationLabels": [
+    "Comics & Cartoon, Anime",
+    "Anime & Comics",
+    "Entertainment"
+  ],
+  "locationCreated": "US",
+  "suggestedWords": [
+    "simply having a wonderful christmas time",
+    "the beatles",
+    "Christmas",
+    "christmastime",
+    "christmas vibes",
+    "christmas beetles",
+    "christmas day",
+    "Christmas Week Snow And Wind",
+    "music for christmas",
+    "snowing christmas tree"
+  ],
+  "contents": [
+    {
+      "desc": "Simply having a wonderful Christmas time #thebeatles #weather #snow #simplyhavingawonderfulchristmastime #snowonfriday ",
+      "textExtra": [
+        {
+          "awemeId": "",
+          "start": 41,
+          "end": 52,
+          "hashtagId": "1235",
+          "hashtagName": "thebeatles",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 53,
+          "end": 61,
+          "hashtagId": "11033",
+          "hashtagName": "weather",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 62,
+          "end": 67,
+          "hashtagId": "6041",
+          "hashtagName": "snow",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 68,
+          "end": 104,
+          "hashtagId": "42114329",
+          "hashtagName": "simplyhavingawonderfulchristmastime",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        },
+        {
+          "awemeId": "",
+          "start": 105,
+          "end": 118,
+          "hashtagId": "5311228",
+          "hashtagName": "snowonfriday",
+          "type": 1,
+          "subType": 0,
+          "isCommerce": false
+        }
+      ]
+    }
+  ],
+  "diversificationId": 10052,
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 100,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "authorStatsV2": {
+    "followerCount": "1069",
+    "followingCount": "1190",
+    "heart": "44700",
+    "heartCount": "44700",
+    "videoCount": "46",
+    "diggCount": "375",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "thomas.tweenslop",
+  "date": "2026-12-14T23:33:51",
+  "post_type": "video"
+}
