@@ -1,0 +1,223 @@
+{
+  "id": "7709674673172172045",
+  "desc": "W",
+  "createTime": "1795048523",
+  "scheduleTime": 0,
+  "video": {
+    "id": "7709674673172172045",
+    "height": 0,
+    "width": 0,
+    "duration": 0,
+    "ratio": "",
+    "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=9XIZmEARbm3IhQHor7C7j32Xtt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "originCover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=9XIZmEARbm3IhQHor7C7j32Xtt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+    "dynamicCover": "",
+    "playAddr": "",
+    "downloadAddr": "",
+    "shareCover": [
+      ""
+    ],
+    "reflowCover": ""
+  },
+  "author": {
+    "id": "7647701450261365773",
+    "shortId": "",
+    "uniqueId": "tuffname.14",
+    "nickname": "🍫⭐️ChurroBear🍫⭐️",
+    "avatarLarger": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/5fd54873c5699d8fdad5c25c86d78318~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2f5eda80&x-expires=1797638400&x-signature=SW7zs8uxdT0uUtOPGF4uwnM3LSc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarMedium": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/5fd54873c5699d8fdad5c25c86d78318~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=43d4b2cc&x-expires=1797638400&x-signature=51g%2FsEtQn%2FyhuAffr39o%2BXW7tew%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/5fd54873c5699d8fdad5c25c86d78318~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=b6162298&x-expires=1797638400&x-signature=t%2BFZC8aUQqPKlDbz4aXcQ%2FDm6tM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "signature": "\"I would never leave you\"",
+    "createTime": 1780619277,
+    "verified": false,
+    "secUid": "MS4wLjABAAAAOtZ8jjP1AtGGuxp0O18pw8upN8Qf0qLh8uaXnhVaX_OlGP86UZ0I3w1ePKMb5GjF",
+    "ftc": false,
+    "relation": 0,
+    "openFavorite": false,
+    "commentSetting": 0,
+    "duetSetting": 0,
+    "stitchSetting": 0,
+    "privateAccount": false,
+    "secret": false,
+    "isADVirtual": false,
+    "roomId": "",
+    "uniqueIdModifyTime": 0,
+    "ttSeller": false,
+    "downloadSetting": 0,
+    "recommendReason": "",
+    "nowInvitationCardUrl": "",
+    "nickNameModifyTime": 0,
+    "isEmbedBanned": false,
+    "canExpPlaylist": false,
+    "suggestAccountBind": false,
+    "UserStoryStatus": 1,
+    "shortDramaCreator": {}
+  },
+  "music": {
+    "id": "7704048997364402228",
+    "title": "Never forget my love",
+    "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oY5rJce8tKIsdmAqAgLYylAGverh6eSIG1Ffkw",
+    "coverLarge": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oomHbG5nKeAIrA7rASALIebyIFNeeAlkNAGl1p~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverMedium": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oomHbG5nKeAIrA7rASALIebyIFNeeAlkNAGl1p~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "coverThumb": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oomHbG5nKeAIrA7rASALIebyIFNeeAlkNAGl1p~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+    "authorName": "Fernando Nainggolan",
+    "original": false,
+    "private": false,
+    "duration": 29,
+    "album": "Never forget my love",
+    "scheduleSearchTime": 0,
+    "collected": false,
+    "preciseDuration": {
+      "preciseDuration": 29.976,
+      "preciseShootDuration": 29.976,
+      "preciseAuditionDuration": 29.976,
+      "preciseVideoDuration": 6000
+    },
+    "isCopyrighted": false,
+    "tt2dsp": {
+      "tt_to_dsp_song_infos": []
+    },
+    "is_unlimited_music": false,
+    "is_commerce_music": false,
+    "shoot_duration": 29
+  },
+  "challenges": [],
+  "stats": {
+    "diggCount": 132200,
+    "shareCount": 3487,
+    "commentCount": 1609,
+    "playCount": 841000,
+    "collectCount": "15713"
+  },
+  "statsV2": {
+    "diggCount": "132200",
+    "shareCount": "3487",
+    "commentCount": "1609",
+    "playCount": "841000",
+    "collectCount": "15713",
+    "repostCount": "0"
+  },
+  "warnInfo": [],
+  "originalItem": false,
+  "officalItem": false,
+  "textExtra": [],
+  "secret": false,
+  "forFriend": false,
+  "digged": false,
+  "itemCommentStatus": 0,
+  "isProhibited": false,
+  "takeDown": 0,
+  "effectStickers": [],
+  "authorStats": {
+    "followerCount": 1086,
+    "followingCount": 326,
+    "heart": 178300,
+    "heartCount": 178300,
+    "videoCount": 203,
+    "diggCount": 332,
+    "friendCount": 0
+  },
+  "privateItem": false,
+  "stickersOnItem": [],
+  "isAd": false,
+  "shareEnabled": true,
+  "comments": [],
+  "duetDisplay": 0,
+  "stitchDisplay": 0,
+  "indexEnabled": true,
+  "imagePost": {
+    "images": [
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=9XIZmEARbm3IhQHor7C7j32Xtt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=pL0BxyEkpWnWq7QBguF57R2WONA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 922,
+        "imageHeight": 646
+      },
+      {
+        "imageURL": {
+          "urlList": [
+            "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/b0cae737be1045059cb6646b63e550d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=sZVJSsvZr0tsLptHAOoxi%2FzSM68%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+            "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/b0cae737be1045059cb6646b63e550d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=bP51Wn4ml7%2FLstDS5n1BKUkQWHc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+          ]
+        },
+        "imageWidth": 1080,
+        "imageHeight": 1176
+      }
+    ],
+    "cover": {
+      "imageURL": {
+        "urlList": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=9XIZmEARbm3IhQHor7C7j32Xtt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=pL0BxyEkpWnWq7QBguF57R2WONA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 922,
+      "imageHeight": 646
+    },
+    "shareCover": {
+      "imageURL": {
+        "urlList": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=9XIZmEARbm3IhQHor7C7j32Xtt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-i-photomode-tx/98f98785c927451d996476f5450052eb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797638400&x-signature=pL0BxyEkpWnWq7QBguF57R2WONA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        ]
+      },
+      "imageWidth": 922,
+      "imageHeight": 646
+    },
+    "title": ""
+  },
+  "locationCreated": "US",
+  "suggestedWords": [
+    "defnot.aniyah01",
+    "aniyah",
+    "girl meets a woman",
+    "im having a boy today",
+    "aniyah_san",
+    "girl meets her monster",
+    "speed and aaliyah plays fortnite",
+    "girl vs woman"
+  ],
+  "contents": [
+    {
+      "desc": "W",
+      "textExtra": []
+    }
+  ],
+  "collected": false,
+  "channelTags": [],
+  "item_control": {
+    "can_repost": true
+  },
+  "IsAigc": false,
+  "AIGCDescription": "",
+  "ShowAIGC": true,
+  "backendSourceEventTracking": "",
+  "CategoryType": 120,
+  "textLanguage": "en",
+  "textTranslatable": true,
+  "titleLanguage": "un",
+  "titleTranslatable": false,
+  "authorStatsV2": {
+    "followerCount": "1086",
+    "followingCount": "326",
+    "heart": "178300",
+    "heartCount": "178300",
+    "videoCount": "203",
+    "diggCount": "332",
+    "friendCount": "0"
+  },
+  "isReviewing": false,
+  "creatorAIComment": {
+    "hasAITopic": false,
+    "categoryList": [],
+    "eligibleVideo": false,
+    "notEligibleReason": 101
+  },
+  "user": "tuffname.14",
+  "date": "2026-11-19T00:35:23",
+  "post_type": "image"
+}
